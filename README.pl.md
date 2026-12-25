@@ -1,0 +1,169 @@
+<p align="center">
+  <img src="png/v2/cover-pl.png" alt="Okładka: 8+1 Praw projektowania doświadczeń" width="420">
+</p>
+
+<h1 align="center">Ekspansywny Projekt Kwantowy (QED)</h1>
+<p align="center"><strong>8+1 Praw, by projektować godne zaufania doświadczenia cyfrowe i zrobić audyt swojego produktu w 10 minut.</strong></p>
+
+<p align="center">
+  <a href="pdf/pl-quantum-expansive-design-qed.pdf"><strong>Przeczytaj PDF</strong></a> ·
+  <a href="epub/pl-quantum-expansive-design-qed.epub"><strong>EPUB na czytnik</strong></a> ·
+  <a href="md/pl-quantum-expansive-design-qed.md"><strong>Powierz ją swojej AI</strong></a>
+</p>
+
+<p align="center">
+  <img alt="Bezpłatnie" src="https://img.shields.io/badge/cena-bezpłatnie-3A2A6B">
+  <img alt="Wersja" src="https://img.shields.io/badge/wersja-2-241C58">
+  <img alt="Formaty" src="https://img.shields.io/badge/formaty-PDF%20·%20EPUB%20·%20Markdown-241C58">
+</p>
+
+<p align="center">
+  <a href="README.fr.md">Français</a> ·
+  <a href="README.md">English</a> ·
+  <a href="README.de.md">Deutsch</a> ·
+  <a href="README.es.md">Español</a> ·
+  <a href="README.it.md">Italiano</a> ·
+  <a href="README.pt.md">Português</a> ·
+  <strong>Polski</strong> ·
+  <a href="README.ru.md">Русский</a> ·
+  <a href="README.uk.md">Українська</a> ·
+  <a href="README.tr.md">Türkçe</a> ·
+  <a href="README.vi.md">Tiếng Việt</a> ·
+  <a href="README.id.md">Bahasa Indonesia</a> ·
+  <a href="README.zh.md">中文</a> ·
+  <a href="README.jp.md">日本語</a> ·
+  <a href="README.ko.md">한국어</a> ·
+  <a href="README.ar.md">العربية</a> ·
+  <a href="README.fa.md">فارسی</a> ·
+  <a href="README.hi.md">हिन्दी</a> ·
+  <a href="README.ur.md">اردو (نسخ)</a> ·
+  <a href="README.bn.md">বাংলা</a> ·
+  <a href="README.th.md">ไทย</a>
+</p>
+
+---
+
+## W 30 sekund: gdybyś miał zapamiętać tylko 3 rzeczy
+
+1. Wszystko zaczyna się od intencji. Zanim narysujesz choćby jeden ekran, zadaj sobie pytanie, dlaczego ten produkt ma istnieć i dla kogo.
+2. Treść i forma, projekt i kod, dążą do zbieżności, a ich wpływ staje się dzięki temu maksymalny.
+3. Zapisuj, co musiałeś obniżyć i dlaczego. Obniżone wymaganie nigdy samo nie wraca na dawny poziom.
+
+## Od czego zacząć?
+
+Wybierz wiersz, który do Ciebie pasuje: powie Ci, od czego zacząć i jakie strony do wydruku zabrać ze sobą.
+
+| Kim jesteś… | Zacznij od | Do zabrania (PDF) |
+|---|---|---|
+| **Ciekawość**: chcesz zajrzeć za kulisy produktu cyfrowego | kluczowe punkty | radar do wypełnienia, jedna ocena na Prawo, który uzupełnisz proponowanymi krokami |
+| **Product Designer lub UX/UI Designer** | przegląd Praw | persona kwantowa, ta sama osoba w kilku stanach, oraz radar |
+| **Edukacja**: uczysz się UX/UI albo go nauczasz | przegląd Praw | wszystkie strony do wydruku, w większości najpierw wypełnione jako przykład, potem do wypełnienia |
+| **Lead dev lub lead UX/UI** | to, za co odpowiada projektant | pytania do każdego Prawa, na przegląd zespołowy |
+| **PO, PM lub kierownik projektu** | kluczowe punkty | strona „Kto zmienia co i na kiedy”, do wypełnienia |
+| **Zarząd**: decydujesz i finansujesz, nie projektując samodzielnie | kluczowe punkty | „Kto zmienia co i na kiedy”, do wypełnienia razem z zespołem |
+| **Programowanie**: kodujesz produkt, po stronie interfejsu lub serwera | to, co AI zmienia w zawodzie | prośba o audyt, którą dajesz asystentowi, oraz radar do wypełnienia |
+| **Jakość i wsparcie**: QA, testy odbiorcze lub odpowiadanie użytkownikom | to, co trzeba testować w tym, co wytwarza AI, i jak | radar do wypełnienia, by ocenić swój projekt przed wydaniem |
+| **Sprzedaż**: odpowiadasz klientom na pytania o dostępność, dane lub AI | przegląd Praw | radar do wypełnienia, by umiejscowić swój produkt, Prawo po Prawie, przed spotkaniem z klientem |
+
+## Zrób audyt swojego produktu jeszcze dziś wieczorem
+
+<p align="center">
+  <img src="png/v2/persona-pl.png" alt="Persona kwantowa, wypełniona jako przykład: pierwsza karta, kolejne poniżej" width="640">
+</p>
+
+Persona kwantowa: ta sama osoba, ta sama czynność, kilka stanów jednocześnie. Na 7 kartach śledzi ona też osobę z miejsca na miejsce, w jej grupie i wobec maszyn, które działają w jej imieniu, a kończy się na tym, co z tego wynika. Lepiej wypełnić ją przed oceną: Prawa ocenia się wtedy na podstawie zaobserwowanych stanów, a nie zastygłej persony.
+
+<p align="center">
+  <img src="png/v2/questions-pl.png" alt="Pytania do każdego Prawa, pierwsza strona" width="48%">
+  <img src="png/v2/radar-pl.png" alt="Wykres radarowy 8+1 Praw, wypełniony jako przykład" width="48%">
+</p>
+
+Pytania do każdego Prawa najpierw zadajesz sobie, a potem AI. Oceń każde pytanie od 0 do 5. Prawo otrzymuje ocenę swojego najsłabszego pytania, a bez dowodu nie więcej niż 2. Wykres radarowy przenosi te oceny, Twoje i AI, i pokazuje sygnaturę projektu na pierwszy rzut oka: czyta się wgłębienia i rozbieżności, a nie średnią. Strony do wydruku są na końcu PDF, najpierw wypełnione jako przykład, potem do wypełnienia.
+
+## Powierz ją swojej AI
+
+Ta książka jest napisana, by czytali ją ludzie i wprawiali w działanie agenci. Daj swojemu asystentowi ten prompt, wzięty z „Daj się poprowadzić AI”, oraz plik Markdown, jeśli potrafi przeczytać go w całości.
+
+> **Do przekazania asystentowi · do skopiowania bez zmian**
+>
+> **1. Książka.** To plik <https://github.com/remirosinski/qed/blob/main/md/pl-quantum-expansive-design-qed.md>. Jeśli nie możesz go otworzyć, poproś mnie o niego. Jeśli cały plik nie zawiera sekcji „Daj się poprowadzić AI”, to nie jest właściwe wydanie: powiedz mi o tym i zatrzymaj się. Jeśli nie możesz otworzyć plików projektu, przejdź do kroku 2. Jeśli możesz, postępuj zgodnie z sekcją „Pełny prompt dla asystenta agentowego” w książce.
+>
+> **2. Pytania.** Nie zgadując, zapytaj mnie, na jakim etapie jest projekt i ile mam czasu.
+>
+> **3. Ścieżka.** Pomysł: Prawo 0. Ekrany: Prawo 4. To, co osoba zapamiętuje: Prawo 5. To, co się automatyzuje: Prawo 8. Produkt bez zespołu i bez kodu: „Audyt bez zespołu (z zewnątrz)”. Godzina: „Mało czasu? Krótka ścieżka”. Jeśli nie masz całej książki, poproś mnie o rozdział danego Prawa.
+>
+> **4. Zasady.** Jedno Prawo naraz. Cytuj książkę. Bez dowodu ocena nie przekracza 2. Ty proponujesz, ja decyduję.
+
+Książka daje 8 promptów do skopiowania: 1, by się zorientować, 3 do audytu, 4 do codziennej pracy.
+
+## 8+1 Praw prostymi słowami
+
+| Prawo | W jednym zdaniu |
+|---|---|
+| **0 · Najpierw intencja** | Wszystko zaczyna się od intencji, przed pierwszym ekranem. |
+| **1 · Treść i forma, razem** | Treść i forma są nierozłączne. Projekt i kod również. |
+| **2 · Wpływ kontekstu** | Kontekst zmienia wszystko: produkt musi się do niego dostosować. |
+| **3 · Spójność w każdej skali** | Te same wzorce powtarzają się, w różnych rytmach. |
+| **4 · Dostęp dla wszystkich** | Projektować dla wszystkich agentów, przede wszystkim dla ludzi. |
+| **5 · Wspomnienie** | Zapamiętujemy szczyt i koniec. Emocja tworzy pamięć. |
+| **6 · Ciągła adaptacja** | Produkt, który ewoluuje, nie gubiąc tych, którzy z niego korzystają. |
+| **7 · Żywa sieć** | Żaden produkt nie istnieje sam. Umiar to akt projektowania. |
+| **8 · Interfejs, który znika** | Interfejs znika, ale użytkownik zachowuje kontrolę. |
+
+Każde Prawo zachowuje też swoją pierwotną nazwę (Założycielska Osobliwość, Splątanie UX ◐ UI…), wziętą z obrazu z fizyki, który je zainspirował. Fizyka jest tu obrazem, nigdy dowodem.
+
+## Cykl w sercu książki
+
+**Intencja** (dlaczego) → **UX ◐ UI** (odczucie i wygląd) → **Produkt** (to, co zostaje dostarczone, produkt lub usługa) → **CX** (całościowe doświadczenie) → **Wpływ** (naprawdę zaspokojona potrzeba) → **∞ ciągłe doskonalenie**, potem cykl zaczyna się od nowa, lepiej poinformowany.
+
+## Co zmieniła v2
+
+Ta książka została poddana audytowi jej własnymi pytaniami przez czytelników symulowanych przez AI. Każdy audyt doprowadził do decyzji.
+
+- **Zarzut: za dużo słownictwa technicznego.** Decyzja: mówić wszystko zwykłymi słowami i nadać 8+1 Prawom prostą nazwę.
+- **Podważenie: 46 ocen z 243**, przejrzanych przez drugiego agenta, który mógł je zarówno podnieść, jak i obniżyć: 9 fałszywych ustaleń odrzucono.
+- **Nowe części**: ścieżki według zawodu, audyt z AI, strony do wydruku i to, co AI zmienia w zawodzie.
+
+## Wydania
+
+Każdy język ma własny tytuł. Wydanie francuskie jest wzorcem, pozostałe 20 to jego tłumaczenia, wszystkie w v2.
+
+| Język | Tytuł | Czytaj |
+|---|---|---|
+| Français | Design Quantique Expansif | [PDF](pdf/fr-quantum-expansive-design-qed.pdf) · [EPUB](epub/fr-quantum-expansive-design-qed.epub) · [MD](md/fr-quantum-expansive-design-qed.md) |
+| English | Quantum Expansive Design | [PDF](pdf/en-quantum-expansive-design-qed.pdf) · [EPUB](epub/en-quantum-expansive-design-qed.epub) · [MD](md/en-quantum-expansive-design-qed.md) |
+| Deutsch | Quantenexpansives Design | [PDF](pdf/de-quantum-expansive-design-qed.pdf) · [EPUB](epub/de-quantum-expansive-design-qed.epub) · [MD](md/de-quantum-expansive-design-qed.md) |
+| Español | Diseño Cuántico Expansivo | [PDF](pdf/es-quantum-expansive-design-qed.pdf) · [EPUB](epub/es-quantum-expansive-design-qed.epub) · [MD](md/es-quantum-expansive-design-qed.md) |
+| Italiano | Design Quantistico Espansivo | [PDF](pdf/it-quantum-expansive-design-qed.pdf) · [EPUB](epub/it-quantum-expansive-design-qed.epub) · [MD](md/it-quantum-expansive-design-qed.md) |
+| Português | Design Quântico Expansivo | [PDF](pdf/pt-quantum-expansive-design-qed.pdf) · [EPUB](epub/pt-quantum-expansive-design-qed.epub) · [MD](md/pt-quantum-expansive-design-qed.md) |
+| Polski | Ekspansywny Projekt Kwantowy | [PDF](pdf/pl-quantum-expansive-design-qed.pdf) · [EPUB](epub/pl-quantum-expansive-design-qed.epub) · [MD](md/pl-quantum-expansive-design-qed.md) |
+| Русский | Квантовый расширяющийся дизайн | [PDF](pdf/ru-quantum-expansive-design-qed.pdf) · [EPUB](epub/ru-quantum-expansive-design-qed.epub) · [MD](md/ru-quantum-expansive-design-qed.md) |
+| Українська | Квантовий Експансивний Дизайн | [PDF](pdf/uk-quantum-expansive-design-qed.pdf) · [EPUB](epub/uk-quantum-expansive-design-qed.epub) · [MD](md/uk-quantum-expansive-design-qed.md) |
+| Türkçe | Genişlemeci Kuantum Tasarım | [PDF](pdf/tr-quantum-expansive-design-qed.pdf) · [EPUB](epub/tr-quantum-expansive-design-qed.epub) · [MD](md/tr-quantum-expansive-design-qed.md) |
+| Tiếng Việt | Thiết kế Lượng tử Mở rộng | [PDF](pdf/vi-quantum-expansive-design-qed.pdf) · [EPUB](epub/vi-quantum-expansive-design-qed.epub) · [MD](md/vi-quantum-expansive-design-qed.md) |
+| Bahasa Indonesia | Desain Kuantum Ekspansif | [PDF](pdf/id-quantum-expansive-design-qed.pdf) · [EPUB](epub/id-quantum-expansive-design-qed.epub) · [MD](md/id-quantum-expansive-design-qed.md) |
+| 中文 | 量子扩展设计 | [PDF](pdf/zh-quantum-expansive-design-qed.pdf) · [EPUB](epub/zh-quantum-expansive-design-qed.epub) · [MD](md/zh-quantum-expansive-design-qed.md) |
+| 日本語 | 量子拡張デザイン | [PDF](pdf/jp-quantum-expansive-design-qed.pdf) · [EPUB](epub/jp-quantum-expansive-design-qed.epub) · [MD](md/jp-quantum-expansive-design-qed.md) |
+| 한국어 | 양자 확장 디자인 | [PDF](pdf/ko-quantum-expansive-design-qed.pdf) · [EPUB](epub/ko-quantum-expansive-design-qed.epub) · [MD](md/ko-quantum-expansive-design-qed.md) |
+| العربية | التصميم الكمي التوسعي | [PDF](pdf/ar-quantum-expansive-design-qed.pdf) · [EPUB](epub/ar-quantum-expansive-design-qed.epub) · [MD](md/ar-quantum-expansive-design-qed.md) |
+| فارسی | طراحی کوانتومی گسترشی | [PDF](pdf/fa-quantum-expansive-design-qed.pdf) · [EPUB](epub/fa-quantum-expansive-design-qed.epub) · [MD](md/fa-quantum-expansive-design-qed.md) |
+| हिन्दी | विस्तारशील क्वांटम डिज़ाइन | [PDF](pdf/hi-quantum-expansive-design-qed.pdf) · [EPUB](epub/hi-quantum-expansive-design-qed.epub) · [MD](md/hi-quantum-expansive-design-qed.md) |
+| اردو (نسخ) | کوانٹم ایکسپینسیو ڈیزائن | [PDF](pdf/ur-quantum-expansive-design-qed.pdf) · [EPUB](epub/ur-quantum-expansive-design-qed.epub) · [MD](md/ur-quantum-expansive-design-qed.md) |
+| বাংলা | কোয়ান্টাম এক্সপ্যান্সিভ ডিজাইন | [PDF](pdf/bn-quantum-expansive-design-qed.pdf) · [EPUB](epub/bn-quantum-expansive-design-qed.epub) · [MD](md/bn-quantum-expansive-design-qed.md) |
+| ไทย | การออกแบบเชิงควอนตัมแบบขยายตัว | [PDF](pdf/th-quantum-expansive-design-qed.pdf) · [EPUB](epub/th-quantum-expansive-design-qed.epub) · [MD](md/th-quantum-expansive-design-qed.md) |
+
+## Autor
+
+**Rémi Rosinski**, twórca Ekspansywnego Projektu Kwantowego.
+
+## Wesprzyj projekt
+
+Ta książka nie jest na sprzedaż. Jeśli Ci się przydała, najpiękniejszym podziękowaniem będzie ją udostępnić, stosować i ulepszać. Rozdział na końcu książki mówi, jak wesprzeć dalszy ciąg, jeśli masz na to ochotę.
+
+## Licencja
+
+Ta książka jest dobrem wspólnym. Możesz ją swobodnie kopiować, tłumaczyć i udostępniać (licencja CC0). Pełny tekst znajduje się w [`LICENSE`](LICENSE).
+
+## Wnieś swój wkład
+
+Literówka, niezręczne tłumaczenie, Prawo, które warto uczynić jaśniejszym? Otwórz issue lub dyskusję. Ulepszanie to cała zasada cyklu.
