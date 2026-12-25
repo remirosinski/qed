@@ -1,8 +1,9 @@
 <p align="center">
-  <img src="png/v2/cover-es.png" alt="Portada: 8+1 Leyes del diseño de experiencia" width="420">
+  <img src="png/cover-es.png" alt="Portada: 8+1 Leyes del diseño de experiencia" width="420">
 </p>
 
-<h1 align="center">Diseño Cuántico Expansivo (DCE)</h1>
+<h1 align="center">8+1 Leyes del diseño de experiencia</h1>
+<p align="center">Diseño Cuántico Expansivo (DCE)</p>
 <p align="center"><strong>8+1 Leyes para concebir experiencias digitales dignas de confianza, y auditar tu producto en 10 minutos.</strong></p>
 
 <p align="center">
@@ -18,27 +19,27 @@
 </p>
 
 <p align="center">
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.md">English</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <strong>Español</strong> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.pt.md">Português</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.zh.md">中文</a> ·
-  <a href="README.jp.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.fa.md">فارسی</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.ur.md">اردو (نسخ)</a> ·
-  <a href="README.bn.md">বাংলা</a> ·
-  <a href="README.th.md">ไทย</a>
+  <a href="README.ar.md">AR العربية</a> ·
+  <a href="README.bn.md">BN বাংলা</a> ·
+  <a href="README.de.md">DE Deutsch</a> ·
+  <a href="README.md">EN English</a> ·
+  <strong>ES Español</strong> ·
+  <a href="README.fa.md">FA فارسی</a> ·
+  <a href="README.fr.md">FR Français</a> ·
+  <a href="README.hi.md">HI हिन्दी</a> ·
+  <a href="README.id.md">ID Bahasa Indonesia</a> ·
+  <a href="README.it.md">IT Italiano</a> ·
+  <a href="README.jp.md">JP 日本語</a> ·
+  <a href="README.ko.md">KO 한국어</a> ·
+  <a href="README.pl.md">PL Polski</a> ·
+  <a href="README.pt.md">PT Português</a> ·
+  <a href="README.ru.md">RU Русский</a> ·
+  <a href="README.th.md">TH ไทย</a> ·
+  <a href="README.tr.md">TR Türkçe</a> ·
+  <a href="README.uk.md">UK Українська</a> ·
+  <a href="README.ur.md">UR اردو (نسخ)</a> ·
+  <a href="README.vi.md">VI Tiếng Việt</a> ·
+  <a href="README.zh.md">ZH 中文</a>
 </p>
 
 ---
@@ -68,14 +69,14 @@ Elige la línea que se te parezca: te dice por dónde empezar, y qué páginas p
 ## Auditar tu producto esta noche
 
 <p align="center">
-  <img src="png/v2/persona-es.png" alt="La persona cuántica, rellenada como ejemplo: la primera ficha, las siguientes debajo" width="640">
+  <img src="png/persona-es.png" alt="La persona cuántica, rellenada como ejemplo: la primera ficha, las siguientes debajo" width="640">
 </p>
 
 La persona cuántica: una misma persona, una misma actividad, varios estados a la vez. En 7 fichas, sigue también a la persona de un lugar a otro, en su entorno y frente a las máquinas que actúan por ella, y termina con lo que se saca de todo ello. Más vale rellenarla antes de puntuar: las Leyes se puntúan entonces sobre estados observados y no sobre una persona fija.
 
 <p align="center">
-  <img src="png/v2/questions-es.png" alt="Las preguntas de cada Ley, primera página" width="48%">
-  <img src="png/v2/radar-es.png" alt="El gráfico de radar de las 8+1 Leyes, rellenado como ejemplo" width="48%">
+  <img src="png/questions-es.png" alt="Las preguntas de cada Ley, primera página" width="48%">
+  <img src="png/radar-es.png" alt="El gráfico de radar de las 8+1 Leyes, rellenado como ejemplo" width="48%">
 </p>
 
 Las preguntas de cada Ley se hacen primero a uno mismo, y después a la IA. Puntúa cada pregunta de 0 a 5. La Ley toma la más baja, y sin prueba, no más de 2. El gráfico de radar lleva esas puntuaciones, las tuyas y las de la IA, y muestra la firma del proyecto de un vistazo: se leen los huecos y las diferencias, no la media. Las páginas para imprimir están al final del PDF, rellenadas como ejemplo y luego en blanco.
@@ -128,29 +129,29 @@ Este libro se ha auditado con sus propias preguntas, por lectores simulados por 
 
 Cada idioma tiene su propio título. La edición francesa es la referencia, las otras 20 están traducidas de ella, todas en v2.
 
-| Idioma | Título | Leer |
-|---|---|---|
-| Français | Design Quantique Expansif | [PDF](pdf/fr-quantum-expansive-design-qed.pdf) · [EPUB](epub/fr-quantum-expansive-design-qed.epub) · [MD](md/fr-quantum-expansive-design-qed.md) |
-| English | Quantum Expansive Design | [PDF](pdf/en-quantum-expansive-design-qed.pdf) · [EPUB](epub/en-quantum-expansive-design-qed.epub) · [MD](md/en-quantum-expansive-design-qed.md) |
-| Deutsch | Quantenexpansives Design | [PDF](pdf/de-quantum-expansive-design-qed.pdf) · [EPUB](epub/de-quantum-expansive-design-qed.epub) · [MD](md/de-quantum-expansive-design-qed.md) |
-| Español | Diseño Cuántico Expansivo | [PDF](pdf/es-quantum-expansive-design-qed.pdf) · [EPUB](epub/es-quantum-expansive-design-qed.epub) · [MD](md/es-quantum-expansive-design-qed.md) |
-| Italiano | Design Quantistico Espansivo | [PDF](pdf/it-quantum-expansive-design-qed.pdf) · [EPUB](epub/it-quantum-expansive-design-qed.epub) · [MD](md/it-quantum-expansive-design-qed.md) |
-| Português | Design Quântico Expansivo | [PDF](pdf/pt-quantum-expansive-design-qed.pdf) · [EPUB](epub/pt-quantum-expansive-design-qed.epub) · [MD](md/pt-quantum-expansive-design-qed.md) |
-| Polski | Ekspansywny Projekt Kwantowy | [PDF](pdf/pl-quantum-expansive-design-qed.pdf) · [EPUB](epub/pl-quantum-expansive-design-qed.epub) · [MD](md/pl-quantum-expansive-design-qed.md) |
-| Русский | Квантовый расширяющийся дизайн | [PDF](pdf/ru-quantum-expansive-design-qed.pdf) · [EPUB](epub/ru-quantum-expansive-design-qed.epub) · [MD](md/ru-quantum-expansive-design-qed.md) |
-| Українська | Квантовий Експансивний Дизайн | [PDF](pdf/uk-quantum-expansive-design-qed.pdf) · [EPUB](epub/uk-quantum-expansive-design-qed.epub) · [MD](md/uk-quantum-expansive-design-qed.md) |
-| Türkçe | Genişlemeci Kuantum Tasarım | [PDF](pdf/tr-quantum-expansive-design-qed.pdf) · [EPUB](epub/tr-quantum-expansive-design-qed.epub) · [MD](md/tr-quantum-expansive-design-qed.md) |
-| Tiếng Việt | Thiết kế Lượng tử Mở rộng | [PDF](pdf/vi-quantum-expansive-design-qed.pdf) · [EPUB](epub/vi-quantum-expansive-design-qed.epub) · [MD](md/vi-quantum-expansive-design-qed.md) |
-| Bahasa Indonesia | Desain Kuantum Ekspansif | [PDF](pdf/id-quantum-expansive-design-qed.pdf) · [EPUB](epub/id-quantum-expansive-design-qed.epub) · [MD](md/id-quantum-expansive-design-qed.md) |
-| 中文 | 量子扩展设计 | [PDF](pdf/zh-quantum-expansive-design-qed.pdf) · [EPUB](epub/zh-quantum-expansive-design-qed.epub) · [MD](md/zh-quantum-expansive-design-qed.md) |
-| 日本語 | 量子拡張デザイン | [PDF](pdf/jp-quantum-expansive-design-qed.pdf) · [EPUB](epub/jp-quantum-expansive-design-qed.epub) · [MD](md/jp-quantum-expansive-design-qed.md) |
-| 한국어 | 양자 확장 디자인 | [PDF](pdf/ko-quantum-expansive-design-qed.pdf) · [EPUB](epub/ko-quantum-expansive-design-qed.epub) · [MD](md/ko-quantum-expansive-design-qed.md) |
-| العربية | التصميم الكمي التوسعي | [PDF](pdf/ar-quantum-expansive-design-qed.pdf) · [EPUB](epub/ar-quantum-expansive-design-qed.epub) · [MD](md/ar-quantum-expansive-design-qed.md) |
-| فارسی | طراحی کوانتومی گسترشی | [PDF](pdf/fa-quantum-expansive-design-qed.pdf) · [EPUB](epub/fa-quantum-expansive-design-qed.epub) · [MD](md/fa-quantum-expansive-design-qed.md) |
-| हिन्दी | विस्तारशील क्वांटम डिज़ाइन | [PDF](pdf/hi-quantum-expansive-design-qed.pdf) · [EPUB](epub/hi-quantum-expansive-design-qed.epub) · [MD](md/hi-quantum-expansive-design-qed.md) |
-| اردو (نسخ) | کوانٹم ایکسپینسیو ڈیزائن | [PDF](pdf/ur-quantum-expansive-design-qed.pdf) · [EPUB](epub/ur-quantum-expansive-design-qed.epub) · [MD](md/ur-quantum-expansive-design-qed.md) |
-| বাংলা | কোয়ান্টাম এক্সপ্যান্সিভ ডিজাইন | [PDF](pdf/bn-quantum-expansive-design-qed.pdf) · [EPUB](epub/bn-quantum-expansive-design-qed.epub) · [MD](md/bn-quantum-expansive-design-qed.md) |
-| ไทย | การออกแบบเชิงควอนตัมแบบขยายตัว | [PDF](pdf/th-quantum-expansive-design-qed.pdf) · [EPUB](epub/th-quantum-expansive-design-qed.epub) · [MD](md/th-quantum-expansive-design-qed.md) |
+| Código | Idioma | Título | Leer |
+|---|---|---|---|
+| AR | العربية | <span dir="rtl">8+1 قوانين لتصميم التجربة</span> | [PDF](pdf/ar-quantum-expansive-design-qed.pdf) · [EPUB](epub/ar-quantum-expansive-design-qed.epub) · [MD](md/ar-quantum-expansive-design-qed.md) |
+| BN | বাংলা | অভিজ্ঞতা ডিজাইনের 8+1 সূত্র | [PDF](pdf/bn-quantum-expansive-design-qed.pdf) · [EPUB](epub/bn-quantum-expansive-design-qed.epub) · [MD](md/bn-quantum-expansive-design-qed.md) |
+| DE | Deutsch | 8+1 Gesetze des Erfahrungsdesigns | [PDF](pdf/de-quantum-expansive-design-qed.pdf) · [EPUB](epub/de-quantum-expansive-design-qed.epub) · [MD](md/de-quantum-expansive-design-qed.md) |
+| EN | English | 8+1 Laws of experience design | [PDF](pdf/en-quantum-expansive-design-qed.pdf) · [EPUB](epub/en-quantum-expansive-design-qed.epub) · [MD](md/en-quantum-expansive-design-qed.md) |
+| ES | Español | 8+1 Leyes del diseño de experiencia | [PDF](pdf/es-quantum-expansive-design-qed.pdf) · [EPUB](epub/es-quantum-expansive-design-qed.epub) · [MD](md/es-quantum-expansive-design-qed.md) |
+| FA | فارسی | <span dir="rtl">8+1 قانون طراحی تجربه</span> | [PDF](pdf/fa-quantum-expansive-design-qed.pdf) · [EPUB](epub/fa-quantum-expansive-design-qed.epub) · [MD](md/fa-quantum-expansive-design-qed.md) |
+| FR | Français | 8+1 lois du design d'expérience | [PDF](pdf/fr-quantum-expansive-design-qed.pdf) · [EPUB](epub/fr-quantum-expansive-design-qed.epub) · [MD](md/fr-quantum-expansive-design-qed.md) |
+| HI | हिन्दी | अनुभव डिज़ाइन के 8+1 नियम | [PDF](pdf/hi-quantum-expansive-design-qed.pdf) · [EPUB](epub/hi-quantum-expansive-design-qed.epub) · [MD](md/hi-quantum-expansive-design-qed.md) |
+| ID | Bahasa Indonesia | 8+1 Hukum desain pengalaman | [PDF](pdf/id-quantum-expansive-design-qed.pdf) · [EPUB](epub/id-quantum-expansive-design-qed.epub) · [MD](md/id-quantum-expansive-design-qed.md) |
+| IT | Italiano | 8+1 Leggi del design dell'esperienza | [PDF](pdf/it-quantum-expansive-design-qed.pdf) · [EPUB](epub/it-quantum-expansive-design-qed.epub) · [MD](md/it-quantum-expansive-design-qed.md) |
+| JP | 日本語 | 体験デザインの8+1の法則 | [PDF](pdf/jp-quantum-expansive-design-qed.pdf) · [EPUB](epub/jp-quantum-expansive-design-qed.epub) · [MD](md/jp-quantum-expansive-design-qed.md) |
+| KO | 한국어 | 경험 디자인의 8+1 법칙 | [PDF](pdf/ko-quantum-expansive-design-qed.pdf) · [EPUB](epub/ko-quantum-expansive-design-qed.epub) · [MD](md/ko-quantum-expansive-design-qed.md) |
+| PL | Polski | 8+1 Praw projektowania doświadczeń | [PDF](pdf/pl-quantum-expansive-design-qed.pdf) · [EPUB](epub/pl-quantum-expansive-design-qed.epub) · [MD](md/pl-quantum-expansive-design-qed.md) |
+| PT | Português | 8+1 Leis do design de experiência | [PDF](pdf/pt-quantum-expansive-design-qed.pdf) · [EPUB](epub/pt-quantum-expansive-design-qed.epub) · [MD](md/pt-quantum-expansive-design-qed.md) |
+| RU | Русский | 8+1 Законов дизайна опыта | [PDF](pdf/ru-quantum-expansive-design-qed.pdf) · [EPUB](epub/ru-quantum-expansive-design-qed.epub) · [MD](md/ru-quantum-expansive-design-qed.md) |
+| TH | ไทย | กฎ 8+1 ข้อของการออกแบบประสบการณ์ | [PDF](pdf/th-quantum-expansive-design-qed.pdf) · [EPUB](epub/th-quantum-expansive-design-qed.epub) · [MD](md/th-quantum-expansive-design-qed.md) |
+| TR | Türkçe | Deneyim tasarımının 8+1 Yasası | [PDF](pdf/tr-quantum-expansive-design-qed.pdf) · [EPUB](epub/tr-quantum-expansive-design-qed.epub) · [MD](md/tr-quantum-expansive-design-qed.md) |
+| UK | Українська | 8+1 Законів дизайну досвіду | [PDF](pdf/uk-quantum-expansive-design-qed.pdf) · [EPUB](epub/uk-quantum-expansive-design-qed.epub) · [MD](md/uk-quantum-expansive-design-qed.md) |
+| UR | اردو (نسخ) | <span dir="rtl">تجربہ ڈیزائن کے <span dir="ltr">8+1</span> اصول</span> | [PDF](pdf/ur-quantum-expansive-design-qed.pdf) · [EPUB](epub/ur-quantum-expansive-design-qed.epub) · [MD](md/ur-quantum-expansive-design-qed.md) |
+| VI | Tiếng Việt | 8+1 Định luật thiết kế trải nghiệm | [PDF](pdf/vi-quantum-expansive-design-qed.pdf) · [EPUB](epub/vi-quantum-expansive-design-qed.epub) · [MD](md/vi-quantum-expansive-design-qed.md) |
+| ZH | 中文 | 体验设计的 8+1 法则 | [PDF](pdf/zh-quantum-expansive-design-qed.pdf) · [EPUB](epub/zh-quantum-expansive-design-qed.epub) · [MD](md/zh-quantum-expansive-design-qed.md) |
 
 ## Autor
 
