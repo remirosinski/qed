@@ -1,0 +1,39 @@
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#1f1b3a;font:1.0625rem/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif}
+main{max-width:58rem;margin:0 auto;padding:2rem 1.25rem 3rem}
+img{max-width:100%;height:auto}
+h1{font-size:clamp(1.9rem,6vw,2.6rem);line-height:1.2;margin:1.5rem 0 .5rem}
+h2{font-size:1.5rem;line-height:1.35;margin:2.75rem 0 1rem;padding-bottom:.35rem;border-bottom:1px solid #d9d6ea}
+p,ul,ol{margin:.9rem 0}
+ul,ol{padding-inline-start:1.6rem}
+li+li{margin-top:.4rem}
+hr{border:0;border-top:1px solid #d9d6ea;margin:2rem 0}
+.centre{text-align:center}
+.badge{display:inline-block;margin:.15rem;padding:.2rem .7rem;border-radius:6px;background:#241c58;color:#fff;font-size:.9rem}
+a{color:#3b2fa0}
+.langues a,.langues strong{display:inline-block;padding:.25rem 0}
+a:focus-visible,.tableau:focus-visible{outline:3px solid #3b2fa0;outline-offset:3px;border-radius:4px}
+body:lang(ko){word-break:keep-all}
+blockquote{margin:1.25rem 0;padding:.5rem 1.25rem;border-inline-start:5px solid #3b2fa0;background:#f6f5fb;overflow-wrap:anywhere}
+code{font-size:.95em;background:#f0eef9;padding:.1rem .3rem;border-radius:4px}
+.tableau{overflow-x:auto;margin:1.25rem 0}
+table{border-collapse:collapse;width:100%}
+th,td{border:1px solid #d9d6ea;padding:.55rem .75rem;text-align:start;vertical-align:top}
+th{background:#f6f5fb}
+.portes{margin:1.75rem 0}
+.portes table{table-layout:fixed;border-collapse:separate;border-spacing:.6rem 0}
+.portes th,.portes td{border:0;text-align:center;vertical-align:middle}
+.portes th{background:#241c58;border-radius:10px 10px 0 0;padding:0}
+.portes th a{display:block;padding:1rem .5rem;color:#fff;font-size:1.15rem}
+.portes td{background:#f6f5fb;border-radius:0 0 10px 10px;font-size:.95rem;line-height:1.45}
+details{border-bottom:1px solid #d9d6ea}
+summary{padding:.8rem .25rem;cursor:pointer}
+summary:hover{background:#f6f5fb}
+summary:focus-visible,button:focus-visible{outline:3px solid #3b2fa0;outline-offset:3px;border-radius:4px}
+details>p{margin:.25rem 1.4rem 1.1rem}
+.copie{position:relative;margin:1.25rem 0;background:#f6f5fb;border-inline-start:5px solid #3b2fa0}
+.copie pre{margin:0;padding:3.6rem 1.25rem 1.25rem;white-space:pre-wrap;overflow-wrap:anywhere}
+.copie code{background:none;padding:0;font:1rem/1.6 ui-monospace,Consolas,monospace}
+.copie button{position:absolute;inset-block-start:.75rem;inset-inline-end:.75rem;min-height:2.6rem;padding:0 1.1rem;border:0;border-radius:8px;background:#241c58;color:#fff;font:600 1rem system-ui,sans-serif;cursor:pointer}
+@media (max-width:30rem){.tableau table{font-size:.875rem;line-height:1.45}.tableau th,.tableau td{padding:.45rem .35rem}.portes table{border-spacing:.3rem 0}.portes th a{font-size:1rem}.portes td{padding:.55rem .35rem;font-size:.85rem}}

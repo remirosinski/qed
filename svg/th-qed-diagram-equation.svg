@@ -1,4 +1,6 @@
-<svg width="1300" height="848" xmlns="http://www.w3.org/2000/svg">
+<svg width="1300" height="848" xmlns="http://www.w3.org/2000/svg" role="img" lang="th" aria-labelledby="nom dit">
+    <title id="nom">สมการ</title>
+    <desc id="dit">E = (D / C) · I รูปแบบของประสบการณ์ที่ได้สัมผัส (E) เกิดจากพลังของการออกแบบ (D) ซึ่งถูกหน่วงด้วยจิตสำนึก (C) และคูณด้วยทุกสิ่งที่กระทำและไหลเวียนอยู่ในประสบการณ์ นั่นคือการปฏิสัมพันธ์ (I)</desc>
     <path fill="#ffffff" stroke="none" d="M 0 0 L 1300 0 L 1300 848 L 0 848 Z"/>
     <g transform="matrix(1 0 0 1 0 8)">
         <path fill="#241c58" stroke="#3fe0d0" stroke-width="3" d="M 50 60 L 1250 60 C 1274.3005 60 1294 79.69947 1294 104 L 1294 333 C 1294 357.30054 1274.3005 377 1250 377 L 50 377 C 25.69947 377 6 357.30054 6 333 L 6 104 C 6 79.69947 25.69947 60 50 60 Z"/>

@@ -1,4 +1,6 @@
-<svg width="1300" height="560" xmlns="http://www.w3.org/2000/svg">
+<svg width="1300" height="560" xmlns="http://www.w3.org/2000/svg" role="img" lang="ko" aria-labelledby="nom dit">
+    <title id="nom">4가지 동력</title>
+    <desc id="dit">4가지 동력이 의존으로 이끕니다: 아첨하기, 앞질러 가기, 지어내기, 열어 두기. 3가지는 언제나 함정이 됩니다. 네 번째인 열어 두기는 멈췄던 곳에서 다시 시작하도록 도울 때 쓸모가 있기도 합니다.</desc>
     <path fill="#ffffff" stroke="none" d="M 0 0 L 1300 0 L 1300 560 L 0 560 Z"/>
     <g transform="matrix(1 0 0 1 50 -46)">
         <path fill="none" stroke="#241c58" stroke-width="4" d="M 326 90 C 326 104.359406 314.3594 116 300 116 C 285.6406 116 274 104.359406 274 90 C 274 75.640594 285.6406 64 300 64 C 314.3594 64 326 75.640594 326 90 Z"/>
@@ -11,7 +13,7 @@
         <path fill="none" stroke="#241c58" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 12" d="M 340 390 C 520 390 740 240 913 240"/>
         <path fill="none" stroke="#241c58" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M 913 227 L 928 240 L 913 253"/>
         <path fill="none" stroke="#241c58" stroke-width="4" d="M 1064 240 C 1064 275.34622 1035.3462 304 1000 304 C 964.6537 304 936 275.34622 936 240 C 936 204.65378 964.6537 176 1000 176 C 1035.3462 176 1064 204.65378 1064 240 Z"/>
-        <path fill="#3fe0d0" stroke="none" d="M 1017 240 C 1017 249.38882 1009.38885 257 1000 257 C 990.61115 257 983 249.38882 983 240 C 983 230.61118 990.61115 223 1000 223 C 1009.38885 223 1017 230.61118 1017 240 Z"/>
+        <path fill="#3fe0d0" stroke="#241c58" stroke-width="3" d="M 1017 240 C 1017 249.38882 1009.38885 257 1000 257 C 990.61115 257 983 249.38882 983 240 C 983 230.61118 990.61115 223 1000 223 C 1009.38885 223 1017 230.61118 1017 240 Z"/>
         <path fill="none" stroke="#241c58" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M 322 412 C 370 468 435 468 555 468"/>
         <path fill="none" stroke="#241c58" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M 555 455 L 570 468 L 555 481"/>
         <path fill="none" stroke="#241c58" stroke-width="4" d="M 622 468 C 622 480.15027 612.15027 490 600 490 C 587.84973 490 578 480.15027 578 468 C 578 455.84973 587.84973 446 600 446 C 612.15027 446 622 455.84973 622 468 Z"/>

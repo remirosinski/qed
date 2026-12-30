@@ -1,4 +1,6 @@
-<svg width="1300" height="521" xmlns="http://www.w3.org/2000/svg">
+<svg width="1300" height="521" xmlns="http://www.w3.org/2000/svg" role="img" lang="th" aria-labelledby="nom dit">
+    <title id="nom">กฎของ Gestalt</title>
+    <desc id="dit">ตาจัดกลุ่มก่อนจะพิจารณารายละเอียด มันรวบรวมสิ่งที่อยู่ใกล้กัน (ความใกล้ชิด) สิ่งที่คล้ายกัน (ความคล้ายคลึง) และเติมเต็มสิ่งที่เกือบจะปิด (การปิด)</desc>
     <path fill="#ffffff" stroke="none" d="M 0 0 L 1300 0 L 1300 521 L 0 521 Z"/>
     <g transform="matrix(1 0 0 1 16 -54)">
         <path fill="#241c58" stroke="none" d="M 176 196 C 176 202.07513 171.07513 207 165 207 C 158.92487 207 154 202.07513 154 196 C 154 189.92487 158.92487 185 165 185 C 171.07513 185 176 189.92487 176 196 Z"/>

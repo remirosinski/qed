@@ -1,4 +1,6 @@
-<svg width="1300" height="662" xmlns="http://www.w3.org/2000/svg">
+<svg width="1300" height="662" xmlns="http://www.w3.org/2000/svg" role="img" lang="ko" aria-labelledby="nom dit">
+    <title id="nom">교차 판독</title>
+    <desc id="dit">판독은 평균을 내지 않습니다: 어디서 갈라지는지를 봅니다. 4가지 판독을 비교합니다: 먼저 매긴 여러분의 점수, 법칙마다 근거를 대는 어시스턴트의 점수, 성격이 다른 도구의 점수, 그리고 결론을 반박하는 것만을 임무로 하는 판독입니다. 2점 이상의 차이는 먼저 제품에서 확인한 다음, 여러분이 이름과 날짜를 적어 결정합니다.</desc>
     <path fill="#ffffff" stroke="none" d="M 0 0 L 1300 0 L 1300 662 L 0 662 Z"/>
     <g transform="matrix(1 0 0 1 6 10)">
         <path fill="none" stroke="#241c58" stroke-width="4" d="M 24 122 L 176.6 122 C 189.85484 122 200.6 132.74516 200.6 146 L 200.6 245 C 200.6 258.25482 189.85484 269 176.6 269 L 24 269 C 10.745166 269 0 258.25482 0 245 L 0 146 C -0 132.74516 10.745166 122 24 122 Z"/>

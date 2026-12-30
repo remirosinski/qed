@@ -1,4 +1,6 @@
-<svg width="1300" height="554" xmlns="http://www.w3.org/2000/svg">
+<svg width="1300" height="554" xmlns="http://www.w3.org/2000/svg" role="img" lang="ko" aria-labelledby="nom dit">
+    <title id="nom">3가지 시간</title>
+    <desc id="dit">같은 1초도 같은 무게를 지니지 않습니다. 측정하면 1초 그대로입니다. 기준점과 함께 느끼면 더 짧게 느껴집니다. 기준점 없이 느끼면 더 길게 느껴집니다.</desc>
     <path fill="#ffffff" stroke="none" d="M 0 0 L 1300 0 L 1300 554 L 0 554 Z"/>
     <g transform="matrix(1 0 0 1 156 -6)">
         <path fill="none" stroke="#241c58" stroke-width="4" d="M 335 123 L 675 123 C 684.38885 123 692 130.61116 692 140 L 692 140 C 692 149.38884 684.38885 157 675 157 L 335 157 C 325.61115 157 318 149.38884 318 140 L 318 140 C 318 130.61116 325.61115 123 335 123 Z"/>

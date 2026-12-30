@@ -1,4 +1,6 @@
-<svg width="1300" height="549" xmlns="http://www.w3.org/2000/svg">
+<svg width="1300" height="549" xmlns="http://www.w3.org/2000/svg" role="img" lang="tr" aria-labelledby="nom dit">
+    <title id="nom">3 süre</title>
+    <desc id="dit">Aynı saniye aynı ağırlığı taşımaz. Ölçüldüğünde bir saniye olarak kalır. Bir referans noktasıyla hissedildiğinde daha kısa görünür. Referans noktası olmadan hissedildiğinde daha uzun görünür.</desc>
     <path fill="#ffffff" stroke="none" d="M 0 0 L 1300 0 L 1300 549 L 0 549 Z"/>
     <g transform="matrix(1 0 0 1 232 -9)">
         <path fill="none" stroke="#241c58" stroke-width="4" d="M 335 123 L 675 123 C 684.38885 123 692 130.61116 692 140 L 692 140 C 692 149.38884 684.38885 157 675 157 L 335 157 C 325.61115 157 318 149.38884 318 140 L 318 140 C 318 130.61116 325.61115 123 335 123 Z"/>

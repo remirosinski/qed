@@ -1,4 +1,6 @@
-<svg width="1300" height="750" xmlns="http://www.w3.org/2000/svg">
+<svg width="1300" height="750" xmlns="http://www.w3.org/2000/svg" role="img" lang="id" aria-labelledby="nom dit">
+    <title id="nom">Asal-usul</title>
+    <desc id="dit">Segalanya berawal dari satu titik: niat, yang masih tak terlihat. Dari titik ini, pengalaman terbentang dan sedikit demi sedikit mencapai semua skala, dari detail hingga produk secara utuh.</desc>
     <path fill="#ffffff" stroke="none" d="M 0 0 L 1300 0 L 1300 750 L 0 750 Z"/>
     <g transform="matrix(1 0 0 1 -39 21)">
         <g opacity="0.95">
@@ -13,7 +15,7 @@
         <g opacity="0.18">
             <path fill="none" stroke="#6a658d" stroke-width="4" d="M 754 270 C 754 404.75748 644.7575 514 510 514 C 375.2425 514 266 404.75748 266 270 C 266 135.24252 375.2425 26 510 26 C 644.7575 26 754 135.24252 754 270 Z"/>
         </g>
-        <path fill="#3fe0d0" stroke="none" d="M 524 270 C 524 277.732 517.732 284 510 284 C 502.26797 284 496 277.732 496 270 C 496 262.268 502.26797 256 510 256 C 517.732 256 524 262.268 524 270 Z"/>
+        <path fill="#3fe0d0" stroke="#241c58" stroke-width="3" d="M 524 270 C 524 277.732 517.732 284 510 284 C 502.26797 284 496 277.732 496 270 C 496 262.268 502.26797 256 510 256 C 517.732 256 524 262.268 524 270 Z"/>
         <path fill="none" stroke="#241c58" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 12" d="M 830 270 L 1070 270"/>
         <path fill="none" stroke="#241c58" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M 1070 257 L 1085 270 L 1070 283"/>
         <g>

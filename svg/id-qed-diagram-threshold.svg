@@ -1,6 +1,8 @@
-<svg width="1300" height="470" xmlns="http://www.w3.org/2000/svg">
+<svg width="1300" height="470" xmlns="http://www.w3.org/2000/svg" role="img" lang="id" aria-labelledby="nom dit">
+    <title id="nom">Ambang</title>
+    <desc id="dit">Sebuah perubahan dijalani dalam 3 tahap: menyiapkan pendekatan, beralih pada saat ambang, lalu mengintegrasikan saat kembali. Apa yang tidak diintegrasikan tidak mengubah apa pun.</desc>
     <path fill="#ffffff" stroke="none" d="M 0 0 L 1300 0 L 1300 470 L 0 470 Z"/>
-    <g transform="matrix(1 0 0 1 -26 -65)">
+    <g transform="matrix(1 0 0 1 -26 -64)">
         <path fill="none" stroke="#241c58" stroke-width="4" d="M 321 200 C 321 225.4051 300.4051 246 275 246 C 249.5949 246 229 225.4051 229 200 C 229 174.5949 249.5949 154 275 154 C 300.4051 154 321 174.5949 321 200 Z"/>
         <path fill="none" stroke="#241c58" stroke-width="4" d="M 696 200 C 696 225.4051 675.4051 246 650 246 C 624.5949 246 604 225.4051 604 200 C 604 174.5949 624.5949 154 650 154 C 675.4051 154 696 174.5949 696 200 Z"/>
         <path fill="none" stroke="#241c58" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M 572.5 213 L 587.5 200 L 572.5 187"/>
@@ -8,6 +10,7 @@
         <path fill="none" stroke="#241c58" stroke-width="4" d="M 1071 200 C 1071 225.4051 1050.4052 246 1025 246 C 999.5949 246 979 225.4051 979 200 C 979 174.5949 999.5949 154 1025 154 C 1050.4052 154 1071 174.5949 1071 200 Z"/>
         <path fill="none" stroke="#241c58" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M 962 213 L 977 200 L 962 187"/>
         <path fill="none" stroke="#241c58" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 12" d="M 724 200 L 962 200"/>
+        <path fill="none" stroke="#241c58" stroke-width="10" d="M 710 200 C 710 233.13708 683.1371 260 650 260 C 616.8629 260 590 233.13708 590 200 C 590 166.86292 616.8629 140 650 140 C 683.1371 140 710 166.86292 710 200 Z"/>
         <path fill="none" stroke="#3fe0d0" stroke-width="5" d="M 710 200 C 710 233.13708 683.1371 260 650 260 C 616.8629 260 590 233.13708 590 200 C 590 166.86292 616.8629 140 650 140 C 683.1371 140 710 166.86292 710 200 Z"/>
         <g>
             <path fill="#241c58" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" paint-order="stroke" d="M 264.3872 210.02539 L 272.02393 210.02539 L 272.02393 188.35059 L 264.18506 189.96777 L 264.18506 184.08301 L 271.979 182.46582 L 280.1997 182.46582 L 280.1997 210.02539 L 287.83643 210.02539 L 287.83643 216 L 264.3872 216 L 264.3872 210.02539 Z"/>

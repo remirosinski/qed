@@ -1,4 +1,6 @@
-<svg width="1300" height="548" xmlns="http://www.w3.org/2000/svg">
+<svg width="1300" height="548" xmlns="http://www.w3.org/2000/svg" role="img" lang="bn" aria-labelledby="nom dit">
+    <title id="nom">Gestalt-এর নিয়ম</title>
+    <desc id="dit">চোখ খুঁটিনাটি দেখার আগে দলবদ্ধ করে। যা কাছাকাছি (নৈকট্য), যা একে অপরের মতো (সাদৃশ্য), তা সে একত্র করে, এবং যা প্রায় বন্ধ, তা সম্পূর্ণ করে নেয় (সমাপ্তি)।</desc>
     <path fill="#ffffff" stroke="none" d="M 0 0 L 1300 0 L 1300 548 L 0 548 Z"/>
     <g transform="matrix(1 0 0 1 -4 -52)">
         <path fill="#241c58" stroke="none" d="M 176 196 C 176 202.07513 171.07513 207 165 207 C 158.92487 207 154 202.07513 154 196 C 154 189.92487 158.92487 185 165 185 C 171.07513 185 176 189.92487 176 196 Z"/>

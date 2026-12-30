@@ -1,4 +1,6 @@
-<svg width="1300" height="790" xmlns="http://www.w3.org/2000/svg">
+<svg width="1300" height="790" xmlns="http://www.w3.org/2000/svg" role="img" lang="de" aria-labelledby="nom dit">
+    <title id="nom">Die gekreuzten Lesarten</title>
+    <desc id="dit">Man mittelt die Lesarten nicht: Man schaut, wo sie auseinandergehen. 4 Lesarten werden verglichen: Ihre Bewertung, zuerst festgehalten, die eines Assistenten, der jedes Gesetz begründet, die eines Werkzeugs anderer Art, und die, deren einzige Aufgabe es ist, den Befund zu widerlegen. Einen Abstand von 2 Stufen oder mehr prüft man zuerst am Produkt, dann entscheiden Sie, mit einem Namen und einem Datum.</desc>
     <path fill="#ffffff" stroke="none" d="M 0 0 L 1300 0 L 1300 790 L 0 790 Z"/>
     <g transform="matrix(1 0 0 1 6 6)">
         <path fill="none" stroke="#241c58" stroke-width="4" d="M 24 221 L 201.7 221 C 214.95485 221 225.7 231.74516 225.7 245 L 225.7 311 C 225.7 324.25482 214.95485 335 201.7 335 L 24 335 C 10.745166 335 0 324.25482 0 311 L 0 245 C -0 231.74516 10.745166 221 24 221 Z"/>

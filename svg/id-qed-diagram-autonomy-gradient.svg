@@ -1,12 +1,14 @@
-<svg width="1300" height="551" xmlns="http://www.w3.org/2000/svg">
+<svg width="1300" height="551" xmlns="http://www.w3.org/2000/svg" role="img" lang="id" aria-labelledby="nom dit">
+    <title id="nom">Gradien otonomi</title>
+    <desc id="dit">Semakin kecerdasan bertindak sendiri, semakin menuntut kontraknya. Jika ia menyarankan, kita harus dapat mengabaikannya. Jika ia menghasilkan, kita harus dapat mengubah apa yang ia buat. Jika ia bertindak atas inisiatifnya sendiri, kita harus dapat kembali ke keadaan semula. Jika ia mengoordinasikan, segalanya harus dapat ditelusuri.</desc>
     <path fill="#ffffff" stroke="none" d="M 0 0 L 1300 0 L 1300 551 L 0 551 Z"/>
     <g transform="matrix(1 0 0 1 -11 12)">
         <path fill="#000000" stroke="#6a658d" stroke-width="3" stroke-linecap="round" d="M 200 210 L 1100 210"/>
         <path fill="none" stroke="#6a658d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M 1126 197 L 1141 210 L 1126 223"/>
         <path fill="#ffffff" stroke="#241c58" stroke-width="4" d="M 226 210 C 226 224.3594 214.3594 236 200 236 C 185.6406 236 174 224.3594 174 210 C 174 195.64058 185.6406 184 200 184 C 214.3594 184 226 195.64058 226 210 Z"/>
         <path fill="#ffffff" stroke="#241c58" stroke-width="4" d="M 533 210 C 533 228.22539 518.2254 243 500 243 C 481.7746 243 467 228.22539 467 210 C 467 191.7746 481.7746 177 500 177 C 518.2254 177 533 191.7746 533 210 Z"/>
-        <path fill="#3fe0d0" stroke="none" d="M 509 210 C 509 214.97057 504.97058 219 500 219 C 495.02945 219 491 214.97057 491 210 C 491 205.02943 495.02945 201 500 201 C 504.97058 201 509 205.02943 509 210 Z"/>
-        <path fill="#3fe0d0" stroke="none" d="M 445 339 C 445 342.866 441.866 346 438 346 C 434.134 346 431 342.866 431 339 C 431 335.134 434.134 332 438 332 C 441.866 332 445 335.134 445 339 Z"/>
+        <path fill="#3fe0d0" stroke="#241c58" stroke-width="3" d="M 509 210 C 509 214.97057 504.97058 219 500 219 C 495.02945 219 491 214.97057 491 210 C 491 205.02943 495.02945 201 500 201 C 504.97058 201 509 205.02943 509 210 Z"/>
+        <path fill="#3fe0d0" stroke="#241c58" stroke-width="3" d="M 445 339 C 445 342.866 441.866 346 438 346 C 434.134 346 431 342.866 431 339 C 431 335.134 434.134 332 438 332 C 441.866 332 445 335.134 445 339 Z"/>
         <path fill="#ffffff" stroke="#241c58" stroke-width="4" d="M 840 210 C 840 232.09138 822.0914 250 800 250 C 777.9086 250 760 232.09138 760 210 C 760 187.90862 777.9086 170 800 170 C 822.0914 170 840 187.90862 840 210 Z"/>
         <path fill="#ffffff" stroke="#241c58" stroke-width="4" d="M 1147 210 C 1147 235.9574 1125.9574 257 1100 257 C 1074.0426 257 1053 235.9574 1053 210 C 1053 184.04262 1074.0426 163 1100 163 C 1125.9574 163 1147 184.04262 1147 210 Z"/>
         <g transform="matrix(1 0 0 1 0 6)">

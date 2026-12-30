@@ -1,4 +1,6 @@
-<svg width="1300" height="521" xmlns="http://www.w3.org/2000/svg">
+<svg width="1300" height="521" xmlns="http://www.w3.org/2000/svg" role="img" lang="de" aria-labelledby="nom dit">
+    <title id="nom">Die Gestaltgesetze</title>
+    <desc id="dit">Das Auge gruppiert, bevor es ins Detail geht. Es fasst zusammen, was nah beieinanderliegt (Nähe), was sich ähnelt (Ähnlichkeit), und ergänzt, was fast geschlossen ist (Geschlossenheit).</desc>
     <path fill="#ffffff" stroke="none" d="M 0 0 L 1300 0 L 1300 521 L 0 521 Z"/>
     <g transform="matrix(1 0 0 1 -64 -54)">
         <path fill="#241c58" stroke="none" d="M 176 196 C 176 202.07513 171.07513 207 165 207 C 158.92487 207 154 202.07513 154 196 C 154 189.92487 158.92487 185 165 185 C 171.07513 185 176 189.92487 176 196 Z"/>

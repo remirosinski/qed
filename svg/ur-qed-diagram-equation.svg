@@ -1,4 +1,6 @@
-<svg width="1300" height="848" xmlns="http://www.w3.org/2000/svg">
+<svg width="1300" height="848" xmlns="http://www.w3.org/2000/svg" role="img" lang="ur" aria-labelledby="nom dit">
+    <title id="nom">مساوات</title>
+    <desc id="dit">E = (D / C) · I۔ جیے گئے تجربے کی شکل (E) ڈیزائن کی طاقت (D) سے جنم لیتی ہے، شعور (C) سے دھیمی ہوتی ہے، اور ان سب چیزوں سے ضرب کھاتی ہے جو تجربے میں عمل کرتی اور گردش کرتی ہیں، یعنی تعاملات (I)۔</desc>
     <path fill="#ffffff" stroke="none" d="M 0 0 L 1300 0 L 1300 848 L 0 848 Z"/>
     <g transform="matrix(1 0 0 1 0 8)">
         <g transform="matrix(-1 0 0 1 1300 0)">

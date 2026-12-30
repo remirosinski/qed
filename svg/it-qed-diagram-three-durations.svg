@@ -1,4 +1,6 @@
-<svg width="1300" height="549" xmlns="http://www.w3.org/2000/svg">
+<svg width="1300" height="549" xmlns="http://www.w3.org/2000/svg" role="img" lang="it" aria-labelledby="nom dit">
+    <title id="nom">Le 3 durate</title>
+    <desc id="dit">Lo stesso secondo non ha lo stesso peso. Misurato, resta un secondo. Percepito con un punto di riferimento, sembra più breve. Percepito senza punto di riferimento, sembra più lungo.</desc>
     <path fill="#ffffff" stroke="none" d="M 0 0 L 1300 0 L 1300 549 L 0 549 Z"/>
     <g transform="matrix(0.99616855 0 0 0.99616855 305 -8)">
         <path fill="none" stroke="#241c58" stroke-width="4" d="M 335 123 L 675 123 C 684.38885 123 692 130.61116 692 140 L 692 140 C 692 149.38884 684.38885 157 675 157 L 335 157 C 325.61115 157 318 149.38884 318 140 L 318 140 C 318 130.61116 325.61115 123 335 123 Z"/>

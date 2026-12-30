@@ -1,4 +1,6 @@
-<svg width="1300" height="791" xmlns="http://www.w3.org/2000/svg">
+<svg width="1300" height="791" xmlns="http://www.w3.org/2000/svg" role="img" lang="es" aria-labelledby="nom dit">
+    <title id="nom">Las lecturas cruzadas</title>
+    <desc id="dit">No se hace la media de las lecturas: se mira dónde divergen. Se comparan 4 lecturas: tu puntuación, puesta primero, la de un asistente que justifica cada Ley, la de una herramienta de otra naturaleza, y la que solo tiene una misión, refutar la constatación. Un desfase de 2 puntos o más se verifica primero en el producto, y luego lo zanjas tú, con un nombre y una fecha.</desc>
     <path fill="#ffffff" stroke="none" d="M 0 0 L 1300 0 L 1300 791 L 0 791 Z"/>
     <g transform="matrix(1 0 0 1 6 6)">
         <path fill="none" stroke="#241c58" stroke-width="4" d="M 24 221 L 225.4 221 C 238.65483 221 249.4 231.74516 249.4 245 L 249.4 311 C 249.4 324.25482 238.65483 335 225.4 335 L 24 335 C 10.745166 335 0 324.25482 0 311 L 0 245 C -0 231.74516 10.745166 221 24 221 Z"/>

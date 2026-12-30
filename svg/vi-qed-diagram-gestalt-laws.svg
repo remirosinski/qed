@@ -1,4 +1,6 @@
-<svg width="1300" height="533" xmlns="http://www.w3.org/2000/svg">
+<svg width="1300" height="533" xmlns="http://www.w3.org/2000/svg" role="img" lang="vi" aria-labelledby="nom dit">
+    <title id="nom">Các quy luật Gestalt</title>
+    <desc id="dit">Mắt nhóm lại trước khi đi vào chi tiết. Nó gom những gì ở gần nhau (tính gần kề), những gì giống nhau (tính tương đồng), và hoàn thiện những gì gần như khép kín (tính khép kín).</desc>
     <path fill="#ffffff" stroke="none" d="M 0 0 L 1300 0 L 1300 533 L 0 533 Z"/>
     <g transform="matrix(1 0 0 1 6 -54)">
         <path fill="#241c58" stroke="none" d="M 176 196 C 176 202.07513 171.07513 207 165 207 C 158.92487 207 154 202.07513 154 196 C 154 189.92487 158.92487 185 165 185 C 171.07513 185 176 189.92487 176 196 Z"/>

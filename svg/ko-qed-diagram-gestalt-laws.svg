@@ -1,4 +1,6 @@
-<svg width="1300" height="529" xmlns="http://www.w3.org/2000/svg">
+<svg width="1300" height="529" xmlns="http://www.w3.org/2000/svg" role="img" lang="ko" aria-labelledby="nom dit">
+    <title id="nom">게슈탈트 법칙</title>
+    <desc id="dit">눈은 세부를 보기 전에 먼저 묶습니다. 가까운 것을 모으고(근접성), 서로 닮은 것을 모으며(유사성), 거의 닫힌 것을 완성합니다(폐쇄성).</desc>
     <path fill="#ffffff" stroke="none" d="M 0 0 L 1300 0 L 1300 529 L 0 529 Z"/>
     <g transform="matrix(1 0 0 1 -4 -50)">
         <path fill="#241c58" stroke="none" d="M 176 196 C 176 202.07513 171.07513 207 165 207 C 158.92487 207 154 202.07513 154 196 C 154 189.92487 158.92487 185 165 185 C 171.07513 185 176 189.92487 176 196 Z"/>

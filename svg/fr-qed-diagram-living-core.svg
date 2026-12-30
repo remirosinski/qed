@@ -1,4 +1,6 @@
-<svg width="1300" height="726" xmlns="http://www.w3.org/2000/svg">
+<svg width="1300" height="726" xmlns="http://www.w3.org/2000/svg" role="img" lang="fr" aria-labelledby="nom dit">
+    <title id="nom">Le cœur vivant du vaisseau</title>
+    <desc id="dit">Au cœur du vaisseau, 2 forces, le design et les interactions, et un amorti, la conscience, produisent à chaque instant une expérience : sa géométrie.</desc>
     <path fill="#ffffff" stroke="none" d="M 0 0 L 1300 0 L 1300 726 L 0 726 Z"/>
     <g transform="matrix(1 0 0 1 0 29)">
         <path fill="#ffffff" stroke="#241c58" stroke-width="4" d="M 394 100 C 394 124.30054 374.30054 144 350 144 C 325.69946 144 306 124.30054 306 100 C 306 75.69947 325.69946 56 350 56 C 374.30054 56 394 75.69947 394 100 Z"/>
@@ -10,6 +12,7 @@
         <path fill="#ffffff" stroke="#241c58" stroke-width="4" d="M 994 250 C 994 274.30054 974.30054 294 950 294 C 925.69946 294 906 274.30054 906 250 C 906 225.69948 925.69946 206 950 206 C 974.30054 206 994 225.69948 994 250 Z"/>
         <path fill="none" stroke="#6a658d" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" d="M 741.5 237 L 726.5 250 L 741.5 263"/>
         <path fill="#000000" stroke="#6a658d" stroke-width="3" stroke-linecap="round" d="M 890 250 L 741.5 250"/>
+        <path fill="none" stroke="#241c58" stroke-width="10" d="M 724 250 C 724 290.86908 690.869 324 650 324 C 609.1309 324 576 290.86908 576 250 C 576 209.13092 609.1309 176 650 176 C 690.869 176 724 209.13092 724 250 Z"/>
         <path fill="#ffffff" stroke="#3fe0d0" stroke-width="5" d="M 724 250 C 724 290.86908 690.869 324 650 324 C 609.1309 324 576 290.86908 576 250 C 576 209.13092 609.1309 176 650 176 C 690.869 176 724 209.13092 724 250 Z"/>
         <g transform="matrix(1 0 0 1 0 36)">
             <g>

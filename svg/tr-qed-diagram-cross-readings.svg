@@ -1,4 +1,6 @@
-<svg width="1300" height="774" xmlns="http://www.w3.org/2000/svg">
+<svg width="1300" height="774" xmlns="http://www.w3.org/2000/svg" role="img" lang="tr" aria-labelledby="nom dit">
+    <title id="nom">Çapraz okumalar</title>
+    <desc id="dit">Okumaların ortalaması alınmaz: nerede ayrıştıklarına bakılır. 4 okuma karşılaştırılır: önce verilen sizin puanınız, her Yasayı gerekçelendiren bir asistanın puanı, başka nitelikte bir aracın puanı ve tek görevi tespiti çürütmek olan okuma. 2 puan ya da daha fazla bir farkı önce ürün üzerinde doğrulayın, sonra bir ad ve bir tarihle siz karara bağlayın.</desc>
     <path fill="#ffffff" stroke="none" d="M 0 0 L 1300 0 L 1300 774 L 0 774 Z"/>
     <g transform="matrix(1 0 0 1 6 6)">
         <path fill="none" stroke="#241c58" stroke-width="4" d="M 24 213 L 233.20001 213 C 246.45485 213 257.2 223.74516 257.2 237 L 257.2 303 C 257.2 316.25482 246.45485 327 233.20001 327 L 24 327 C 10.745166 327 0 316.25482 0 303 L 0 237 C -0 223.74516 10.745166 213 24 213 Z"/>

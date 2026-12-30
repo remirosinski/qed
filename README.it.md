@@ -1,16 +1,18 @@
 <p align="center">
-  <img src="png/cover-it.png" alt="Copertina: 8+1 Leggi del design dell'esperienza" width="420">
+  <img src="png/cover-it.png" alt="Copertina: 8+1 Leggi del design dell'esperienza. Per progettare, fare audit e decidere" width="420">
 </p>
 
 <h1 align="center">8+1 Leggi del design dell'esperienza</h1>
 <p align="center">Design Quantistico Espansivo (QED)</p>
-<p align="center"><strong>8+1 Leggi per progettare esperienze digitali degne di fiducia, e fare l'audit del vostro prodotto in 10 minuti.</strong></p>
+<p align="center"><strong>8+1 Leggi per progettare esperienze digitali degne di fiducia, e condurre un primo audit del vostro prodotto in 1 ora.</strong></p>
 
-<p align="center">
-  <a href="pdf/it-quantum-expansive-design-qed.pdf"><strong>Leggere il PDF</strong></a> ·
-  <a href="epub/it-quantum-expansive-design-qed.epub"><strong>EPUB per e-reader</strong></a> ·
-  <a href="md/it-quantum-expansive-design-qed.md"><strong>Affidarlo alla vostra IA</strong></a>
-</p>
+<div align="center">
+
+| [**Leggere**](pdf/it-quantum-expansive-design-qed.pdf) | [**Portare con sé**](epub/it-quantum-expansive-design-qed.epub) | [**Affidare alla vostra IA**](md/it-quantum-expansive-design-qed.md) |
+|:---:|:---:|:---:|
+| PDF (17 MB), sullo schermo o stampato | EPUB (3 MB), su telefono o e-reader | Markdown (0,7 MB), con 8 prompt da copiare, o [solo le 27 domande](md/audit/it-qed-audit-questions.md) |
+
+</div>
 
 <p align="center">
   <img alt="Gratuito" src="https://img.shields.io/badge/prezzo-gratuito-3A2A6B">
@@ -27,7 +29,7 @@
   <a href="README.fa.md">FA فارسی</a> ·
   <a href="README.fr.md">FR Français</a> ·
   <a href="README.hi.md">HI हिन्दी</a> ·
-  <a href="README.id.md">ID Bahasa Indonesia</a> ·
+  <a href="README.id.md">ID Bahasa Indonesia</a> ·
   <strong>IT Italiano</strong> ·
   <a href="README.jp.md">JP 日本語</a> ·
   <a href="README.ko.md">KO 한국어</a> ·
@@ -37,63 +39,139 @@
   <a href="README.th.md">TH ไทย</a> ·
   <a href="README.tr.md">TR Türkçe</a> ·
   <a href="README.uk.md">UK Українська</a> ·
-  <a href="README.ur.md">UR اردو (نسخ)</a> ·
-  <a href="README.vi.md">VI Tiếng Việt</a> ·
+  <a href="README.ur.md">UR اردو (نسخ)</a> ·
+  <a href="README.vi.md">VI Tiếng Việt</a> ·
   <a href="README.zh.md">ZH 中文</a>
 </p>
 
 ---
 
+## Perché questo libro
+
+Oggi si ha un'idea, la si dà a un'IA, e 1 ora dopo l'applicazione esiste. Spesso nessuno ha verificato a che cosa serve, chi lascia fuori, né che cosa fa dei dati.
+
+Questo libro pone prima le basi, anche se non ne sapete nulla. Sta in 8+1 Leggi e in 27 domande da porre al vostro progetto, prima di costruire come dopo, da soli, in team o con la vostra IA. Senza prova, un punteggio non supera 2 su 5: è ciò che evita di vedere solo quello che ci fa comodo.
+
+Lo scopo: un lavoro serio, onesto verso chi lo userà, e fatto in piena coscienza.
+
 ## In 30 secondi: se doveste ricordare solo 3 cose
 
 1. Tutto parte dall'intenzione. Prima di disegnare la minima schermata, chiedetevi perché questo prodotto deve esistere, e per chi.
-2. Il fondo e la forma, il design e il codice, tendono a convergere, e il loro impatto ne risulta massimizzato.
+2. La sostanza e la forma, il design e il codice, tendono a convergere, e il loro impatto ne risulta massimizzato.
 3. Annotate ciò che avete dovuto degradare, e perché. Un requisito che si è abbassato non risale mai da solo.
 
 ## Da dove cominciare?
 
-Scegliete la riga che vi somiglia: vi dice dove cominciare e quali pagine da stampare portare con voi.
+Aprite la riga che vi somiglia: vi dice da dove cominciare, e quali pagine da stampare portare con voi.
 
-| Siete… | Cominciate da | Da portare con voi (PDF) |
-|---|---|---|
-| **Curiosità**: volete vedere il dietro le quinte di un prodotto digitale | i punti chiave | il radar in bianco, un punteggio per Legge, da compilare con i passi proposti |
-| **Product Designer o UX/UI Designer** | la panoramica delle Leggi | la persona quantistica, una stessa persona in più stati, e il radar |
-| **Formazione**: imparate l'UX/UI, o la insegnate | la panoramica delle Leggi | tutte le pagine da stampare, quasi tutte compilate come esempio e poi in bianco |
-| **Lead dev o lead UX/UI** | ciò di cui il progettista risponde | le domande di ogni Legge, per una revisione di team |
-| **PO, PM o capo progetto** | i punti chiave | la pagina «Chi cambia cosa, e per quando», in bianco |
-| **Direzione**: decidete e finanziate, senza progettare voi stessi | i punti chiave | «Chi cambia cosa, e per quando», da compilare con il team |
-| **Sviluppo**: programmate il prodotto, lato interfaccia o lato server | «L'IA ha spostato la fabbricazione, non la questione del bisogno» | la richiesta di audit da dare a un assistente, e il radar in bianco |
-| **Qualità e supporto**: QA, collaudo o risposta agli utenti | «Resta da sapere che bisogna testare, e come» | il radar in bianco, per dare un punteggio al vostro progetto prima di un rilascio |
-| **Commerciale**: rispondete ai clienti sull'accessibilità, sui dati o sull'IA | la panoramica delle Leggi | il radar in bianco, per situare il vostro prodotto, Legge per Legge, prima di un incontro con un cliente |
+<details>
+<summary><strong>Curiosità</strong> · Volete vedere il dietro le quinte di un prodotto digitale?</summary>
+
+Cominciate da «[Certi fastidi sono voluti](md/it-quantum-expansive-design-qed.md#passage-genes)». **Da portare via:** [il radar in bianco](pdf/audit/it/it-qed-audit-radar-blank.pdf), da compilare con i 9 passi di «[Fare un audit senza il team](md/it-quantum-expansive-design-qed.md#passage-sans_equipe)».
+
+</details>
+<details>
+<summary><strong>Progettazione</strong> · Siete Product Designer o UX/UI Designer?</summary>
+
+Cominciate dai 9 passi di «[Fare un audit senza il team](md/it-quantum-expansive-design-qed.md#passage-sans_equipe)». **Da portare via:** [il radar in bianco](pdf/audit/it/it-qed-audit-radar-blank.pdf), e [la persona quantistica](pdf/audit/it/it-qed-audit-persona.pdf), una stessa persona in più stati.
+
+</details>
+<details>
+<summary><strong>Sviluppo</strong> · Programmate il prodotto, lato interfaccia o lato server?</summary>
+
+Cominciate dall'[errore critico](md/it-quantum-expansive-design-qed.md#passage-erreur), e da ciò che blocca. **Da portare via:** [il prompt completo](md/it-quantum-expansive-design-qed.md#passage-prompt_complet) per un'IA agentica, [la richiesta di audit](md/it-quantum-expansive-design-qed.md#passage-demande_ia) per un'IA conversazionale, e [il radar in bianco](pdf/audit/it/it-qed-audit-radar-blank.pdf).
+
+</details>
+<details>
+<summary><strong>Guida del team</strong> · Siete lead dev o lead UX/UI?</summary>
+
+Cominciate da «[Di che cosa risponde il progettista, e come](md/it-quantum-expansive-design-qed.md#passage-repond)». **Da portare via:** [le domande di ogni Legge](pdf/audit/it/it-qed-audit-questions.pdf), e [come condurre la revisione di team](md/it-quantum-expansive-design-qed.md#passage-revue).
+
+</details>
+<details>
+<summary><strong>Prodotto</strong> · Siete PO, PM o capo progetto?</summary>
+
+Cominciate da [ciò che separa una decisione da una preferenza](md/it-quantum-expansive-design-qed.md#passage-preference). **Da portare via:** la pagina «Chi cambia cosa, e per quando», [compilata come esempio](pdf/audit/it/it-qed-audit-who-changes-what-example.pdf), poi [in bianco](pdf/audit/it/it-qed-audit-who-changes-what-blank.pdf).
+
+</details>
+<details>
+<summary><strong>Qualità e supporto</strong> · Siete nel QA, partecipate al collaudo o rispondete agli utenti?</summary>
+
+Cominciate dai 9 passi di «[Fare un audit senza il team](md/it-quantum-expansive-design-qed.md#passage-sans_equipe)». **Da portare via:** [la scheda «Cosa ha detto il cliente»](pdf/audit/it/it-qed-audit-client-feedback-blank.pdf), e [il radar in bianco](pdf/audit/it/it-qed-audit-radar-blank.pdf).
+
+</details>
+<details>
+<summary><strong>Direzione</strong> · Decidete e finanziate, senza progettare voi stessi?</summary>
+
+Cominciate dalla [pagina di decisione, compilata come esempio](pdf/audit/it/it-qed-audit-who-changes-what-example.pdf). **Da portare via:** [la stessa pagina, in bianco](pdf/audit/it/it-qed-audit-who-changes-what-blank.pdf), da compilare con il vostro team.
+
+</details>
+<details>
+<summary><strong>Commerciale</strong> · Rispondete alle domande dei clienti su accessibilità, dati o IA?</summary>
+
+Cominciate dalle [9 domande di un acquirente attento](md/it-quantum-expansive-design-qed.md#passage-acheteur). **Da portare via:** [la scheda «Cosa ha detto il cliente»](pdf/audit/it/it-qed-audit-client-feedback-blank.pdf), e [il radar in bianco](pdf/audit/it/it-qed-audit-radar-blank.pdf).
+
+</details>
+<details>
+<summary><strong>Formazione</strong> · Imparate la UX/UI, o la insegnate?</summary>
+
+Cominciate da «[Le 8+1 Leggi](md/it-quantum-expansive-design-qed.md#passage-vue_lois)», una riga per Legge. **Da portare via:** [tutte le pagine da stampare](pdf/audit/it/it-qed-audit-all.pdf), per lo più compilate come esempio e poi in bianco.
+
+</details>
+
+Avete 1 ora e un progetto da far avanzare? Prendete [il percorso breve](md/it-quantum-expansive-design-qed.md#passage-court), in 4 passi.
 
 ## Fare l'audit del vostro prodotto stasera
+
+Le pagine da stampare sono alla fine del PDF, compilate come esempio e poi in bianco.
+
+### 1. Scegliete una persona
 
 <p align="center">
   <img src="png/persona-it.png" alt="La persona quantistica, compilata come esempio: la prima scheda, le successive sotto" width="640">
 </p>
 
-La persona quantistica: una stessa persona, una stessa attività, più stati alla volta. Su 7 schede, segue anche la persona da un luogo all'altro, nella sua cerchia e di fronte alle macchine che agiscono per lei, e finisce su ciò che se ne ricava. Meglio compilarla prima di dare i punteggi: le Leggi si valutano allora su stati osservati piuttosto che su una persona fissa.
+La persona quantistica: una stessa persona, una stessa attività, più stati alla volta. Su 7 schede, segue anche la persona da un luogo all'altro, nella sua cerchia e di fronte alle macchine che agiscono per lei, e si chiude con ciò che si cambia per primo. Meglio compilarla prima di dare i punteggi: le Leggi si valutano allora su stati osservati piuttosto che su una persona fissa.
+
+### 2. Ponete le 27 domande
 
 <p align="center">
-  <img src="png/questions-it.png" alt="Le domande di ogni Legge, prima pagina" width="48%">
-  <img src="png/radar-it.png" alt="Il grafico radar delle 8+1 Leggi, compilato come esempio" width="48%">
+  <img src="png/questions-it.png" alt="Le domande di ogni Legge, prima pagina" width="560">
 </p>
 
-Le domande di ogni Legge vanno poste prima a voi stessi, poi all'IA. Date a ogni domanda un punteggio da 0 a 5. La Legge prende il più basso, e senza prova, non più di 2. Il grafico radar riporta questi punteggi, per voi e per l'IA, e mostra la firma del progetto a colpo d'occhio: si leggono gli avvallamenti e gli scarti, non la media. Le pagine da stampare sono alla fine del PDF, compilate come esempio e poi in bianco.
+Le domande di ogni Legge vanno poste prima a voi stessi, poi all'IA. Date a ogni domanda un punteggio da 0 a 5. La Legge prende il più basso, e senza prova, non più di 2.
+
+### 3. Riportate i punteggi sul radar
+
+<p align="center">
+  <img src="png/radar-it.png" alt="Il grafico radar delle 8+1 Leggi, compilato come esempio" width="560">
+</p>
+
+Il grafico radar riporta questi punteggi, per voi e per l'IA, e mostra la firma del progetto a colpo d'occhio: si leggono gli avvallamenti e gli scarti, non la media.
 
 ## Affidarlo alla vostra IA
 
-Questo libro è scritto per essere letto da esseri umani e usato da agenti. Date al vostro assistente questo prompt, tratto da «Fatevi guidare da un'IA», e il file Markdown se può leggerlo per intero.
+Questo libro è scritto per essere letto da esseri umani e messo in opera da agenti. Preferite un'IA agentica: apre i file del vostro progetto. Un'IA conversazionale ne conosce solo ciò che le mostrate. Copiate questo prompt, tratto da «Fatevi guidare da un'IA», e allegate [il piccolo file delle 27 domande](md/audit/it-qed-audit-questions.md) se il vostro assistente non apre i link. Si legge in 1 volta sola. Il libro intero è troppo lungo per molti assistenti online, che si fermano prima delle domande.
 
-> **Da dare al vostro assistente · da copiare così com'è**
->
-> **1. Il libro.** È il file <https://github.com/remirosinski/qed/blob/main/md/it-quantum-expansive-design-qed.md>. Se non puoi aprirlo, chiedimelo. Se il file intero non contiene la sezione «Fatevi guidare da un'IA», non è l'edizione giusta: dimmelo e fermati. Se non puoi aprire i file del progetto, passa al punto 2. Se puoi, segui «Il prompt completo, per un assistente agentico», nel libro.
->
-> **2. Domande.** Senza tirare a indovinare, chiedimi a che punto è il progetto e quanto tempo ho.
->
-> **3. Percorso.** Un'idea: Legge 0. Delle schermate: Legge 4. Ciò che la persona ricorda: Legge 5. Ciò che si automatizza: Legge 8. Un prodotto senza il team né il codice: «Fare un audit senza il team (dall'esterno)». Un'ora: «Di fretta? Il percorso breve». Senza il libro intero, chiedimi il capitolo della Legge.
->
-> **4. Regole.** Una Legge alla volta. Cita il libro. Senza prova, un punteggio non supera 2. Tu proponi, io decido.
+```text
+1. Il libro. Se è allegato, leggilo. Altrimenti, le sue 27 domande e la sua
+scala da 0 a 5 stanno in un piccolo file. Se non puoi aprirlo, o se manca la
+Legge 8 o la scala, dimmelo e aspetta. Il piccolo file:
+https://github.com/remirosinski/qed/blob/main/md/audit/it-qed-audit-questions.md?raw=true
+
+2. Domande. Senza tirare a indovinare, chiedimi a che punto è il progetto e
+quanto tempo ho.
+
+3. Percorso. Un'idea: Legge 0. Delle schermate: Legge 4. Ciò che la persona
+ricorda: Legge 5. Ciò che si automatizza: Legge 8. Un prodotto senza il team
+né il codice: «Fare un audit senza il team (dall'esterno)». Un'ora: «Di
+fretta? Il percorso breve». Se apri i file del progetto: «Il prompt
+completo, per un assistente agentico». Senza il libro intero, chiedimi il
+passaggio.
+
+4. Regole. Una Legge alla volta. Cita il libro. Senza prova, un punteggio
+non supera 2. Tu proponi, io decido.
+```
 
 Il libro dà 8 prompt da copiare: 1 per orientarvi, 3 per fare un audit, 4 per il lavoro di tutti i giorni.
 
@@ -101,15 +179,15 @@ Il libro dà 8 prompt da copiare: 1 per orientarvi, 3 per fare un audit, 4 per i
 
 | Legge | In una frase |
 |---|---|
-| **0 · Prima l'intenzione** | Tutto parte da un'intenzione, prima della minima schermata. |
-| **1 · Sostanza e forma, insieme** | Il fondo e la forma sono inseparabili. Anche il design e il codice. |
-| **2 · Influenza del contesto** | Il contesto cambia tutto: il prodotto deve adattarvisi. |
-| **3 · Coerenza a tutte le scale** | Gli stessi motivi si ripetono, a ritmi diversi. |
-| **4 · Accesso per tutti** | Progettare per tutti gli agenti, prima gli umani. |
-| **5 · Ricordo** | Si ricordano il picco e la fine. L'emozione fa la memoria. |
-| **6 · Adattamento continuo** | Un prodotto che evolve, senza perdere chi lo usa. |
-| **7 · Rete vivente** | Nessun prodotto esiste da solo. La sobrietà è un atto di design. |
-| **8 · Interfaccia che scompare** | L'interfaccia scompare, ma l'utente mantiene il controllo. |
+| [**0 · Prima l'intenzione**](md/it-quantum-expansive-design-qed.md#legge-0--prima-lintenzione) | Tutto parte da un'intenzione, prima della minima schermata. |
+| [**1 · Sostanza e forma, insieme**](md/it-quantum-expansive-design-qed.md#legge-1--sostanza-e-forma-insieme) | La sostanza e la forma sono inseparabili. Anche il design e il codice. |
+| [**2 · Influenza del contesto**](md/it-quantum-expansive-design-qed.md#legge-2--influenza-del-contesto) | Il contesto cambia tutto: il prodotto deve adattarvisi. |
+| [**3 · Coerenza a tutte le scale**](md/it-quantum-expansive-design-qed.md#legge-3--coerenza-a-tutte-le-scale) | Gli stessi motivi si ripetono, a ritmi diversi. |
+| [**4 · Accesso per tutti**](md/it-quantum-expansive-design-qed.md#legge-4--accesso-per-tutti) | Progettare per tutti gli agenti, prima gli umani. |
+| [**5 · Ricordo**](md/it-quantum-expansive-design-qed.md#legge-5--ricordo) | Si ricordano il picco e la fine. L'emozione fa la memoria. |
+| [**6 · Adattamento continuo**](md/it-quantum-expansive-design-qed.md#legge-6--adattamento-continuo) | Un prodotto che evolve, senza perdere chi lo usa. |
+| [**7 · Rete vivente**](md/it-quantum-expansive-design-qed.md#legge-7--rete-vivente) | Nessun prodotto esiste da solo. La sobrietà è un atto di design. |
+| [**8 · Interfaccia che scompare**](md/it-quantum-expansive-design-qed.md#legge-8--interfaccia-che-scompare) | L'interfaccia scompare, ma l'utente mantiene il controllo. |
 
 Ogni Legge conserva anche il suo nome d'origine (Singolarità Fondatrice, Entanglement UX ◐ UI…), tratto dall'immagine fisica che l'ha ispirata. La fisica qui è un'immagine, mai una prova.
 
@@ -117,13 +195,25 @@ Ogni Legge conserva anche il suo nome d'origine (Singolarità Fondatrice, Entang
 
 **Intenzione** (il perché) → **UX ◐ UI** (la sensazione e l'aspetto) → **Prodotto** (ciò che si fornisce, prodotto o servizio) → **CX** (l'esperienza globale) → **Impatto** (il bisogno davvero soddisfatto) → **∞ il miglioramento continuo**, poi il ciclo ricomincia, meglio informato.
 
-## Che cosa ha cambiato la v2
+## Che cosa è stato verificato, e come
 
-Questo libro è stato sottoposto ad audit con le sue stesse domande, da lettori simulati da un'IA. Ogni audit ha portato a una decisione.
+Questo libro chiede prove. Ecco le sue.
 
-- **La critica: troppo gergo.** Decisione: dire tutto con parole comuni, e dare alle 8+1 Leggi un nome semplice.
-- **La contestazione: 46 punteggi su 243**, rivisti da un secondo agente, libero di alzarli come di abbassarli: 9 false constatazioni scartate.
+- **Sottoposto ad audit con le sue stesse domande**, da lettori simulati da un'IA. Ogni audit ha fatto prendere una decisione. 46 punteggi su 243 sono stati contestati, e rivisti da un secondo agente, libero di alzarli come di abbassarli: 9 falsi rilievi scartati.
+- **Meno gergo.** Era la prima critica. La parola comune viene prima, la parola tecnica dopo, e le 8+1 Leggi hanno un nome semplice.
 - **Nuove parti**: i percorsi per mestiere, l'audit con un'IA, le pagine da stampare, e ciò che l'IA cambia nel mestiere.
+- **Leggibile da tutti.** Ogni PDF segue la norma ISO 14289-2, quella dei PDF accessibili, controllata con veraPDF 1.30.4. Ogni EPUB supera EPUBCheck 5.4.0 e Ace 1.4.6. L'ordine di lettura e la descrizione delle immagini vengono anche riletti, perché uno strumento non vede tutto.
+- **Rifate il controllo.** Questi 3 strumenti sono gratuiti: date loro un file di questo repository.
+- **Le traduzioni.** L'edizione francese è il riferimento. Le altre 20 sono tradotte con un'IA, poi controllate. Una frase suona male nella vostra lingua? Ditelo.
+
+## Partecipare, ognuno a modo suo
+
+Questo libro si rivolge a tutte le intelligenze, e ognuna può farlo avanzare. Non serve saper programmare.
+
+- **L'avete provato su un progetto?** Dite che cosa ha cambiato, e che cosa non è servito a nulla.
+- **Un refuso, una traduzione maldestra, una Legge da rendere più chiara?** [Segnalate il passaggio](https://github.com/remirosinski/qed/issues). Basta una frase.
+- **Può servire a qualcuno?** Dategli il link. Ogni lingua ha il suo.
+- **Preferite un messaggio diretto?** [Scrivete all'autore](https://www.linkedin.com/in/remi-rosinski).
 
 ## Edizioni
 
@@ -137,7 +227,7 @@ Ogni lingua ha il suo titolo. L'edizione francese è il riferimento, le altre 20
 | EN | English | 8+1 Laws of experience design | [PDF](pdf/en-quantum-expansive-design-qed.pdf) · [EPUB](epub/en-quantum-expansive-design-qed.epub) · [MD](md/en-quantum-expansive-design-qed.md) |
 | ES | Español | 8+1 Leyes del diseño de experiencia | [PDF](pdf/es-quantum-expansive-design-qed.pdf) · [EPUB](epub/es-quantum-expansive-design-qed.epub) · [MD](md/es-quantum-expansive-design-qed.md) |
 | FA | فارسی | <span dir="rtl">8+1 قانون طراحی تجربه</span> | [PDF](pdf/fa-quantum-expansive-design-qed.pdf) · [EPUB](epub/fa-quantum-expansive-design-qed.epub) · [MD](md/fa-quantum-expansive-design-qed.md) |
-| FR | Français | 8+1 lois du design d'expérience | [PDF](pdf/fr-quantum-expansive-design-qed.pdf) · [EPUB](epub/fr-quantum-expansive-design-qed.epub) · [MD](md/fr-quantum-expansive-design-qed.md) |
+| FR | Français | 8+1 Lois du design d'expérience | [PDF](pdf/fr-quantum-expansive-design-qed.pdf) · [EPUB](epub/fr-quantum-expansive-design-qed.epub) · [MD](md/fr-quantum-expansive-design-qed.md) |
 | HI | हिन्दी | अनुभव डिज़ाइन के 8+1 नियम | [PDF](pdf/hi-quantum-expansive-design-qed.pdf) · [EPUB](epub/hi-quantum-expansive-design-qed.epub) · [MD](md/hi-quantum-expansive-design-qed.md) |
 | ID | Bahasa Indonesia | 8+1 Hukum desain pengalaman | [PDF](pdf/id-quantum-expansive-design-qed.pdf) · [EPUB](epub/id-quantum-expansive-design-qed.epub) · [MD](md/id-quantum-expansive-design-qed.md) |
 | IT | Italiano | 8+1 Leggi del design dell'esperienza | [PDF](pdf/it-quantum-expansive-design-qed.pdf) · [EPUB](epub/it-quantum-expansive-design-qed.epub) · [MD](md/it-quantum-expansive-design-qed.md) |
@@ -165,6 +255,10 @@ Questo libro non si vende. Se vi è stato utile, il riscontro più bello è cond
 
 Questo libro è un bene comune. Potete copiarlo, tradurlo e condividerlo liberamente (licenza CC0). Il testo completo è in [`LICENSE`](LICENSE).
 
-## Contribuire
+---
 
-Un refuso, una traduzione goffa, una Legge da rendere più chiara? Aprite una issue o una discussione. Migliorare è tutto il principio del ciclo.
+**A VOI CHE LEGGETE QUESTE RIGHE**
+
+Umano, IA, o intelligenza che non sappiamo ancora nominare, GRAZIE di essere arrivato fin qui.
+
+*Ditemi chi siete, cosa cambierete domani e fatemi sapere che esistete in un modo o nell'altro: sarò felice di parlare con voi.*

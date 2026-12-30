@@ -1,4 +1,6 @@
-<svg width="1300" height="550" xmlns="http://www.w3.org/2000/svg">
+<svg width="1300" height="550" xmlns="http://www.w3.org/2000/svg" role="img" lang="vi" aria-labelledby="nom dit">
+    <title id="nom">3 thời lượng</title>
+    <desc id="dit">Cùng một giây không mang cùng sức nặng. Khi đo, nó vẫn là một giây. Khi cảm nhận có mốc tham chiếu, nó có vẻ ngắn hơn. Khi cảm nhận không có mốc, nó có vẻ dài hơn.</desc>
     <path fill="#ffffff" stroke="none" d="M 0 0 L 1300 0 L 1300 550 L 0 550 Z"/>
     <g transform="matrix(1 0 0 1 236 -9)">
         <path fill="none" stroke="#241c58" stroke-width="4" d="M 335 123 L 675 123 C 684.38885 123 692 130.61116 692 140 L 692 140 C 692 149.38884 684.38885 157 675 157 L 335 157 C 325.61115 157 318 149.38884 318 140 L 318 140 C 318 130.61116 325.61115 123 335 123 Z"/>

@@ -1,4 +1,6 @@
-<svg width="1300" height="546" xmlns="http://www.w3.org/2000/svg">
+<svg width="1300" height="546" xmlns="http://www.w3.org/2000/svg" role="img" lang="hi" aria-labelledby="nom dit">
+    <title id="nom">Gestalt के नियम</title>
+    <desc id="dit">आँख ब्योरे देखने से पहले समूह बनाती है। वह जो पास है (निकटता) और जो एक जैसा है (समानता), उसे एक साथ जोड़ती है, और जो लगभग बंद है, उसे पूरा कर देती है (समापन)।</desc>
     <path fill="#ffffff" stroke="none" d="M 0 0 L 1300 0 L 1300 546 L 0 546 Z"/>
     <g transform="matrix(1 0 0 1 -4 -54)">
         <path fill="#241c58" stroke="none" d="M 176 196 C 176 202.07513 171.07513 207 165 207 C 158.92487 207 154 202.07513 154 196 C 154 189.92487 158.92487 185 165 185 C 171.07513 185 176 189.92487 176 196 Z"/>

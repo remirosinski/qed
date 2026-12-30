@@ -1,4 +1,6 @@
-<svg width="1300" height="549" xmlns="http://www.w3.org/2000/svg">
+<svg width="1300" height="549" xmlns="http://www.w3.org/2000/svg" role="img" lang="es" aria-labelledby="nom dit">
+    <title id="nom">Las 3 duraciones</title>
+    <desc id="dit">El mismo segundo no tiene el mismo peso. Medido, sigue siendo un segundo. Percibido con una referencia, parece más corto. Percibido sin referencia, parece más largo.</desc>
     <path fill="#ffffff" stroke="none" d="M 0 0 L 1300 0 L 1300 549 L 0 549 Z"/>
     <g transform="matrix(1 0 0 1 266 -9)">
         <path fill="none" stroke="#241c58" stroke-width="4" d="M 335 123 L 675 123 C 684.38885 123 692 130.61116 692 140 L 692 140 C 692 149.38884 684.38885 157 675 157 L 335 157 C 325.61115 157 318 149.38884 318 140 L 318 140 C 318 130.61116 325.61115 123 335 123 Z"/>

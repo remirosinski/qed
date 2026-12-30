@@ -1,4 +1,6 @@
-<svg width="1300" height="662" xmlns="http://www.w3.org/2000/svg">
+<svg width="1300" height="662" xmlns="http://www.w3.org/2000/svg" role="img" lang="zh" aria-labelledby="nom dit">
+    <title id="nom">交叉解读</title>
+    <desc id="dit">解读不取平均值：我们看它们在哪里出现分歧。有 4 种解读可以比较：你的分数（先给出）、一个逐条法则说明理由的助手的分数、一个不同性质的工具的分数，以及唯一任务是驳斥结论的那一种。2 分或以上的差距，先在产品上核实，再由你来裁定，并写上姓名和日期。</desc>
     <path fill="#ffffff" stroke="none" d="M 0 0 L 1300 0 L 1300 662 L 0 662 Z"/>
     <g transform="matrix(1 0 0 1 6 8)">
         <path fill="none" stroke="#241c58" stroke-width="4" d="M 24 155 L 176.6 155 C 189.85484 155 200.6 165.74516 200.6 179 L 200.6 245 C 200.6 258.25482 189.85484 269 176.6 269 L 24 269 C 10.745166 269 0 258.25482 0 245 L 0 179 C -0 165.74516 10.745166 155 24 155 Z"/>

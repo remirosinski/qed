@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "A citation is welcomed, never required. Nothing here is conditional on it."
+title: "8+1 Laws of experience design: Quantum Expansive Design (QED)"
+abstract: >-
+  A free book to design digital products people can trust, and to audit them, alone or with an AI:
+  8+1 Laws of experience design (Law 0 to Law 8), their audit questions, sheets to fill in and prompts.
+  Published in 21 languages. The French edition, Design Quantique Expansif (DQE), is the reference.
+type: dataset
+authors:
+  - family-names: Rosinski
+    given-names: Rémi
+license: CC0-1.0
+repository-code: "https://github.com/remirosinski/qed"
+url: "https://github.com/remirosinski/qed"
+keywords:
+  - user experience
+  - user interface
+  - design theory
+  - design system
+  - quantum metaphor
+preferred-citation:
+  type: book
+  title: "8+1 Laws of experience design: Quantum Expansive Design (QED)"
+  authors:
+    - family-names: Rosinski
+      given-names: Rémi
+  edition: "v.2"
+  license: CC0-1.0
+  url: "https://github.com/remirosinski/qed"

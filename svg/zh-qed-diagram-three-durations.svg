@@ -1,4 +1,6 @@
-<svg width="1300" height="553" xmlns="http://www.w3.org/2000/svg">
+<svg width="1300" height="553" xmlns="http://www.w3.org/2000/svg" role="img" lang="zh" aria-labelledby="nom dit">
+    <title id="nom">3 种时长</title>
+    <desc id="dit">同一秒钟并不一样重。测量出来，它仍是一秒。有参照地去感受，它显得更短。没有参照地去感受，它显得更长。</desc>
     <path fill="#ffffff" stroke="none" d="M 0 0 L 1300 0 L 1300 553 L 0 553 Z"/>
     <g transform="matrix(1 0 0 1 160 -7)">
         <path fill="none" stroke="#241c58" stroke-width="4" d="M 335 123 L 675 123 C 684.38885 123 692 130.61116 692 140 L 692 140 C 692 149.38884 684.38885 157 675 157 L 335 157 C 325.61115 157 318 149.38884 318 140 L 318 140 C 318 130.61116 325.61115 123 335 123 Z"/>
